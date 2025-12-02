@@ -1,0 +1,198 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+  user-select: none;
+}
+
+main{
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(rgb(18, 18, 18),rgb(30, 30, 30));
+  
+  
+
+  overflow: auto;  
+  padding-top: 30px;
+  overflow: hidden;
+
+  
+
+}
+.reelscontainer{
+  height:98vh ;
+  width: 450px;
+  overflow-y: scroll;
+padding:30px;
+
+  margin: auto;
+    display: flex;
+    align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 20px;
+   scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+  display: none;
+}
+.allreels{
+  height: 100%;
+ min-height: calc(100vh - 60px);
+  width: 100%;
+  background-color: black;
+  border-radius: 10px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+     scroll-snap-align: start;
+  scroll-snap-stop: always;
+  gap: 20px;
+  flex-shrink: 0;
+
+ 
+}
+
+.reel{
+  height: 100%;
+  width: 100%;
+
+
+  
+}
+.reel video{
+  height:100% ;
+  width: 100%;
+  object-fit: cover;
+   
+}
+.bottom img{
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+}
+
+.bottom{
+  height: 18.0%;
+  background:linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0.508),rgba(0, 0, 0, 0.848));
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+
+  padding: 15px;
+  padding-right: 60px;
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+ 
+}
+button{
+  height: 40px;
+  width: 80px;
+  padding: 4px 2px;
+  border-radius: 10px;
+  background-color: transparent;
+  border: 1px solid white;
+  font-weight: 500;
+  backdrop-filter: blur(1px);
+  pointer-events: none;
+  
+}
+h5{
+  font-size: 24px;
+}
+p{
+  font-size: 17px;
+}
+.profile{
+  display: flex;
+  flex-direction: row;
+  /* gap: 90px; */
+    align-items: center;
+  justify-content: space-between;
+}
+.pimg{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+span{
+  color: rgb(229, 229, 229);
+}
+.description{
+  font-size: 14px;
+}
+
+.icons{
+  position: absolute;
+  color: white;
+  display: flex;
+
+  flex-direction: column;
+  bottom: 18px;
+  right: 4px;
+  
+  font-weight: 300;
+  background-color: rgba(255, 0, 0, 0);
+  /* z-index: 9; */
+  font-size: 29px;
+  gap: 10px;
+  padding: 4px;
+
+
+}
+i{
+  font-weight: 100;
+  color: rgba(255, 255, 255, 0.699);
+  pointer-events: none;
+}
+h4{
+  font-size: 12px;
+  font-weight: 300;
+  text-align: center;
+}
+
+.like{
+color: red;
+}
+
+.like-btn{
+/* background-color: blue; */
+}
+
+.sound{
+  height: 50px;
+  width: 50px;
+  background-color: rgba(255, 255, 255, 0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  color: rgb(255, 255, 255);
+  position: absolute;
+  transition: 0.2s all;
+  z-index: 5;
+  right: 7px;
+  top: 4px;
+
+}
+
+
+
+
+.sound>i{
+  font-size: 25px;
+}
+.sound:active{
+ scale: 0.9;
+}
